@@ -1,0 +1,1 @@
+Diese App lädt Daten aus einem OData Service und zeigt diese an.
